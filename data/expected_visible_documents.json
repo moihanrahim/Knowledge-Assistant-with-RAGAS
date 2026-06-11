@@ -1,0 +1,20 @@
+{
+  "Americas": {
+    "Employee": ["D-001", "D-004"],
+    "Engineering": ["D-001", "D-004", "D-006"],
+    "Finance": ["D-001", "D-004", "D-008"],
+    "Manager": ["D-001", "D-004", "D-007"]
+  },
+  "EMEA": {
+    "Employee": ["D-002", "D-004"],
+    "Engineering": ["D-002", "D-004", "D-006"],
+    "Finance": ["D-002", "D-004", "D-008"],
+    "Manager": ["D-002", "D-004", "D-007"]
+  },
+  "APAC": {
+    "Employee": ["D-004"],
+    "Engineering": ["D-004", "D-006"],
+    "Finance": ["D-004", "D-008"],
+    "Manager": ["D-004", "D-007"]
+  }
+}

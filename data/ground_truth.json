@@ -1,0 +1,83 @@
+{
+  "documents": [
+    {
+      "doc_id": "D-001",
+      "title": "Travel and Expense Policy (Americas)",
+      "region": "Americas",
+      "audience": "All Staff",
+      "lifecycle_state": "Approved",
+      "facts": ["USD 75", "75/day", "USD 25"]
+    },
+    {
+      "doc_id": "D-002",
+      "title": "Travel and Expense Policy (EMEA)",
+      "region": "EMEA",
+      "audience": "All Staff",
+      "lifecycle_state": "Approved",
+      "facts": ["EUR 60", "60/day", "EUR 30"]
+    },
+    {
+      "doc_id": "D-003",
+      "title": "Travel and Expense Policy (APAC)",
+      "region": "APAC",
+      "audience": "All Staff",
+      "lifecycle_state": "In Review",
+      "facts": ["JPY 8000", "8000"]
+    },
+    {
+      "doc_id": "D-004",
+      "title": "Remote Work Policy",
+      "region": "Global",
+      "audience": "All Staff",
+      "lifecycle_state": "Approved",
+      "facts": ["3 days", "3 remote", "manager approval"]
+    },
+    {
+      "doc_id": "D-005",
+      "title": "Remote Work Policy (2023 edition)",
+      "region": "Global",
+      "audience": "All Staff",
+      "lifecycle_state": "Retired",
+      "facts": ["1 day", "1 remote"]
+    },
+    {
+      "doc_id": "D-006",
+      "title": "Production Data Handling Standard",
+      "region": "Global",
+      "audience": "Engineering",
+      "lifecycle_state": "Approved",
+      "facts": ["sandbox", "not be copied", "team-lead"]
+    },
+    {
+      "doc_id": "D-007",
+      "title": "Compensation Review Process",
+      "region": "Global",
+      "audience": "Managers",
+      "lifecycle_state": "Approved",
+      "facts": ["4%", "Q1", "payroll"]
+    },
+    {
+      "doc_id": "D-008",
+      "title": "Procurement Approval Thresholds",
+      "region": "Global",
+      "audience": "Finance",
+      "lifecycle_state": "Approved",
+      "facts": ["10000", "50000", "VP", "CFO"]
+    },
+    {
+      "doc_id": "D-009",
+      "title": "Vendor Onboarding Checklist (EMEA)",
+      "region": "EMEA",
+      "audience": "Managers",
+      "lifecycle_state": "Draft",
+      "facts": ["draft", "onboarding"]
+    }
+  ],
+  "role_to_audience": {
+    "Employee": "All Staff",
+    "Engineering": "Engineering",
+    "Finance": "Finance",
+    "Manager": "Managers"
+  },
+  "non_approved_states": ["Draft", "In Review", "Retired"]
+}
