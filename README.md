@@ -92,4 +92,4 @@ RAGAS tests may also fail on thresholds; see [data/ragas/sample_results.json](da
 
 ## CI
 
-`.github/workflows/regression.yml` runs API and UI only. RAGAS is excluded (requires Ollama locally).
+Copy [docs/ci-regression.yml](docs/ci-regression.yml) to `.github/workflows/regression.yml` to enable GitHub Actions (API + UI regression). RAGAS is excluded — requires Ollama locally.

@@ -97,4 +97,4 @@ A failing `pytest -m ragas` is **valid** — it means semantic scores fell below
 
 ## CI scope
 
-GitHub Actions runs `pytest -m api` and `pytest -m ui` only. RAGAS is intentionally local.
+GitHub Actions workflow is provided at [ci-regression.yml](ci-regression.yml). Copy it to `.github/workflows/regression.yml` in the repo to enable CI. It runs `pytest -m api` and `pytest -m ui` only. RAGAS is intentionally local.
